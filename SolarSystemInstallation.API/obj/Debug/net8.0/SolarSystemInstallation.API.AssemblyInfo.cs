@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SolarSystemInstallation.API")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+30814d71552fbc7eb8f517ec98a55ab1e228b0f2")]
 [assembly: System.Reflection.AssemblyProductAttribute("SolarSystemInstallation.API")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SolarSystemInstallation.API")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
