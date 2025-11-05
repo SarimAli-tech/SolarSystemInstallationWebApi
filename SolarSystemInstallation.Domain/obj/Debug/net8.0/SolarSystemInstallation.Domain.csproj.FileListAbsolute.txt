@@ -1,0 +1,11 @@
+G:\SolarSystemInstallation_with_sln\SolarSystemInstallation\SolarSystemInstallation.Domain\bin\Debug\net8.0\SolarSystemInstallation.Domain.deps.json
+G:\SolarSystemInstallation_with_sln\SolarSystemInstallation\SolarSystemInstallation.Domain\bin\Debug\net8.0\SolarSystemInstallation.Domain.dll
+G:\SolarSystemInstallation_with_sln\SolarSystemInstallation\SolarSystemInstallation.Domain\bin\Debug\net8.0\SolarSystemInstallation.Domain.pdb
+G:\SolarSystemInstallation_with_sln\SolarSystemInstallation\SolarSystemInstallation.Domain\obj\Debug\net8.0\SolarSystemInstallation.Domain.GeneratedMSBuildEditorConfig.editorconfig
+G:\SolarSystemInstallation_with_sln\SolarSystemInstallation\SolarSystemInstallation.Domain\obj\Debug\net8.0\SolarSystemInstallation.Domain.AssemblyInfoInputs.cache
+G:\SolarSystemInstallation_with_sln\SolarSystemInstallation\SolarSystemInstallation.Domain\obj\Debug\net8.0\SolarSystemInstallation.Domain.AssemblyInfo.cs
+G:\SolarSystemInstallation_with_sln\SolarSystemInstallation\SolarSystemInstallation.Domain\obj\Debug\net8.0\SolarSystemInstallation.Domain.csproj.CoreCompileInputs.cache
+G:\SolarSystemInstallation_with_sln\SolarSystemInstallation\SolarSystemInstallation.Domain\obj\Debug\net8.0\SolarSystemInstallation.Domain.dll
+G:\SolarSystemInstallation_with_sln\SolarSystemInstallation\SolarSystemInstallation.Domain\obj\Debug\net8.0\refint\SolarSystemInstallation.Domain.dll
+G:\SolarSystemInstallation_with_sln\SolarSystemInstallation\SolarSystemInstallation.Domain\obj\Debug\net8.0\SolarSystemInstallation.Domain.pdb
+G:\SolarSystemInstallation_with_sln\SolarSystemInstallation\SolarSystemInstallation.Domain\obj\Debug\net8.0\ref\SolarSystemInstallation.Domain.dll

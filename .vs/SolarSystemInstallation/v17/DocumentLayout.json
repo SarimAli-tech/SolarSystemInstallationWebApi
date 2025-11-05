@@ -1,0 +1,198 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "G:\\SolarSystemInstallation_with_sln\\SolarSystemInstallation\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0E9D10E0-9D41-4A4A-9C1E-8DEA5946FDAB}|SolarSystemInstallation.Infrastructure\\SolarSystemInstallation.Infrastructure.csproj|g:\\solarsysteminstallation_with_sln\\solarsysteminstallation\\solarsysteminstallation.infrastructure\\repositories\\menurepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E9D10E0-9D41-4A4A-9C1E-8DEA5946FDAB}|SolarSystemInstallation.Infrastructure\\SolarSystemInstallation.Infrastructure.csproj|solutionrelative:solarsysteminstallation.infrastructure\\repositories\\menurepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78620ECF-07BC-4B6D-BDEC-519016799672}|SolarSystemInstallation.API\\SolarSystemInstallation.API.csproj|g:\\solarsysteminstallation_with_sln\\solarsysteminstallation\\solarsysteminstallation.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78620ECF-07BC-4B6D-BDEC-519016799672}|SolarSystemInstallation.API\\SolarSystemInstallation.API.csproj|solutionrelative:solarsysteminstallation.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78620ECF-07BC-4B6D-BDEC-519016799672}|SolarSystemInstallation.API\\SolarSystemInstallation.API.csproj|g:\\solarsysteminstallation_with_sln\\solarsysteminstallation\\solarsysteminstallation.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{78620ECF-07BC-4B6D-BDEC-519016799672}|SolarSystemInstallation.API\\SolarSystemInstallation.API.csproj|solutionrelative:solarsysteminstallation.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78620ECF-07BC-4B6D-BDEC-519016799672}|SolarSystemInstallation.API\\SolarSystemInstallation.API.csproj|g:\\solarsysteminstallation_with_sln\\solarsysteminstallation\\solarsysteminstallation.api\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78620ECF-07BC-4B6D-BDEC-519016799672}|SolarSystemInstallation.API\\SolarSystemInstallation.API.csproj|solutionrelative:solarsysteminstallation.api\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{032D1CDC-1556-410A-A84E-7833B1FBF973}|SolarSystemInstallation.Application\\SolarSystemInstallation.Application.csproj|g:\\solarsysteminstallation_with_sln\\solarsysteminstallation\\solarsysteminstallation.application\\services\\jwttokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{032D1CDC-1556-410A-A84E-7833B1FBF973}|SolarSystemInstallation.Application\\SolarSystemInstallation.Application.csproj|solutionrelative:solarsysteminstallation.application\\services\\jwttokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78620ECF-07BC-4B6D-BDEC-519016799672}|SolarSystemInstallation.API\\SolarSystemInstallation.API.csproj|g:\\solarsysteminstallation_with_sln\\solarsysteminstallation\\solarsysteminstallation.api\\controllers\\menucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78620ECF-07BC-4B6D-BDEC-519016799672}|SolarSystemInstallation.API\\SolarSystemInstallation.API.csproj|solutionrelative:solarsysteminstallation.api\\controllers\\menucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E9D10E0-9D41-4A4A-9C1E-8DEA5946FDAB}|SolarSystemInstallation.Infrastructure\\SolarSystemInstallation.Infrastructure.csproj|g:\\solarsysteminstallation_with_sln\\solarsysteminstallation\\solarsysteminstallation.infrastructure\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E9D10E0-9D41-4A4A-9C1E-8DEA5946FDAB}|SolarSystemInstallation.Infrastructure\\SolarSystemInstallation.Infrastructure.csproj|solutionrelative:solarsysteminstallation.infrastructure\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A3A4067-2FAB-4DB4-9CEE-00DC76BFF58C}|SolarSystemInstallation.Domain\\SolarSystemInstallation.Domain.csproj|g:\\solarsysteminstallation_with_sln\\solarsysteminstallation\\solarsysteminstallation.domain\\models\\usermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A3A4067-2FAB-4DB4-9CEE-00DC76BFF58C}|SolarSystemInstallation.Domain\\SolarSystemInstallation.Domain.csproj|solutionrelative:solarsysteminstallation.domain\\models\\usermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A3A4067-2FAB-4DB4-9CEE-00DC76BFF58C}|SolarSystemInstallation.Domain\\SolarSystemInstallation.Domain.csproj|g:\\solarsysteminstallation_with_sln\\solarsysteminstallation\\solarsysteminstallation.domain\\models\\menumodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A3A4067-2FAB-4DB4-9CEE-00DC76BFF58C}|SolarSystemInstallation.Domain\\SolarSystemInstallation.Domain.csproj|solutionrelative:solarsysteminstallation.domain\\models\\menumodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E9D10E0-9D41-4A4A-9C1E-8DEA5946FDAB}|SolarSystemInstallation.Infrastructure\\SolarSystemInstallation.Infrastructure.csproj|g:\\solarsysteminstallation_with_sln\\solarsysteminstallation\\solarsysteminstallation.infrastructure\\dbhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E9D10E0-9D41-4A4A-9C1E-8DEA5946FDAB}|SolarSystemInstallation.Infrastructure\\SolarSystemInstallation.Infrastructure.csproj|solutionrelative:solarsysteminstallation.infrastructure\\dbhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A3A4067-2FAB-4DB4-9CEE-00DC76BFF58C}|SolarSystemInstallation.Domain\\SolarSystemInstallation.Domain.csproj|g:\\solarsysteminstallation_with_sln\\solarsysteminstallation\\solarsysteminstallation.domain\\models\\registeruser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A3A4067-2FAB-4DB4-9CEE-00DC76BFF58C}|SolarSystemInstallation.Domain\\SolarSystemInstallation.Domain.csproj|solutionrelative:solarsysteminstallation.domain\\models\\registeruser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MenuRepository.cs",
+              "DocumentMoniker": "G:\\SolarSystemInstallation_with_sln\\SolarSystemInstallation\\SolarSystemInstallation.Infrastructure\\Repositories\\MenuRepository.cs",
+              "RelativeDocumentMoniker": "SolarSystemInstallation.Infrastructure\\Repositories\\MenuRepository.cs",
+              "ToolTip": "G:\\SolarSystemInstallation_with_sln\\SolarSystemInstallation\\SolarSystemInstallation.Infrastructure\\Repositories\\MenuRepository.cs",
+              "RelativeToolTip": "SolarSystemInstallation.Infrastructure\\Repositories\\MenuRepository.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAswFMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T17:34:27.27Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UserModel.cs",
+              "DocumentMoniker": "G:\\SolarSystemInstallation_with_sln\\SolarSystemInstallation\\SolarSystemInstallation.Domain\\Models\\UserModel.cs",
+              "RelativeDocumentMoniker": "SolarSystemInstallation.Domain\\Models\\UserModel.cs",
+              "ToolTip": "G:\\SolarSystemInstallation_with_sln\\SolarSystemInstallation\\SolarSystemInstallation.Domain\\Models\\UserModel.cs",
+              "RelativeToolTip": "SolarSystemInstallation.Domain\\Models\\UserModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T16:11:18.853Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "G:\\SolarSystemInstallation_with_sln\\SolarSystemInstallation\\SolarSystemInstallation.API\\appsettings.json",
+              "RelativeDocumentMoniker": "SolarSystemInstallation.API\\appsettings.json",
+              "ToolTip": "G:\\SolarSystemInstallation_with_sln\\SolarSystemInstallation\\SolarSystemInstallation.API\\appsettings.json",
+              "RelativeToolTip": "SolarSystemInstallation.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-03T16:09:10.278Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "G:\\SolarSystemInstallation_with_sln\\SolarSystemInstallation\\SolarSystemInstallation.API\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "SolarSystemInstallation.API\\Controllers\\UserController.cs",
+              "ToolTip": "G:\\SolarSystemInstallation_with_sln\\SolarSystemInstallation\\SolarSystemInstallation.API\\Controllers\\UserController.cs",
+              "RelativeToolTip": "SolarSystemInstallation.API\\Controllers\\UserController.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAjwCwAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T15:53:29.701Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "RegisterUser.cs",
+              "DocumentMoniker": "G:\\SolarSystemInstallation_with_sln\\SolarSystemInstallation\\SolarSystemInstallation.Domain\\Models\\RegisterUser.cs",
+              "RelativeDocumentMoniker": "SolarSystemInstallation.Domain\\Models\\RegisterUser.cs",
+              "ToolTip": "G:\\SolarSystemInstallation_with_sln\\SolarSystemInstallation\\SolarSystemInstallation.Domain\\Models\\RegisterUser.cs",
+              "RelativeToolTip": "SolarSystemInstallation.Domain\\Models\\RegisterUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T15:32:07.892Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "G:\\SolarSystemInstallation_with_sln\\SolarSystemInstallation\\SolarSystemInstallation.API\\Program.cs",
+              "RelativeDocumentMoniker": "SolarSystemInstallation.API\\Program.cs",
+              "ToolTip": "G:\\SolarSystemInstallation_with_sln\\SolarSystemInstallation\\SolarSystemInstallation.API\\Program.cs",
+              "RelativeToolTip": "SolarSystemInstallation.API\\Program.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAwwEUAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T14:49:05.134Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "JwtTokenService.cs",
+              "DocumentMoniker": "G:\\SolarSystemInstallation_with_sln\\SolarSystemInstallation\\SolarSystemInstallation.Application\\Services\\JwtTokenService.cs",
+              "RelativeDocumentMoniker": "SolarSystemInstallation.Application\\Services\\JwtTokenService.cs",
+              "ToolTip": "G:\\SolarSystemInstallation_with_sln\\SolarSystemInstallation\\SolarSystemInstallation.Application\\Services\\JwtTokenService.cs",
+              "RelativeToolTip": "SolarSystemInstallation.Application\\Services\\JwtTokenService.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAYwCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T14:48:13.73Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MenuController.cs",
+              "DocumentMoniker": "G:\\SolarSystemInstallation_with_sln\\SolarSystemInstallation\\SolarSystemInstallation.API\\Controllers\\MenuController.cs",
+              "RelativeDocumentMoniker": "SolarSystemInstallation.API\\Controllers\\MenuController.cs",
+              "ToolTip": "G:\\SolarSystemInstallation_with_sln\\SolarSystemInstallation\\SolarSystemInstallation.API\\Controllers\\MenuController.cs",
+              "RelativeToolTip": "SolarSystemInstallation.API\\Controllers\\MenuController.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAYwFsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T17:40:27.552Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MenuModel.cs",
+              "DocumentMoniker": "G:\\SolarSystemInstallation_with_sln\\SolarSystemInstallation\\SolarSystemInstallation.Domain\\Models\\MenuModel.cs",
+              "RelativeDocumentMoniker": "SolarSystemInstallation.Domain\\Models\\MenuModel.cs",
+              "ToolTip": "G:\\SolarSystemInstallation_with_sln\\SolarSystemInstallation\\SolarSystemInstallation.Domain\\Models\\MenuModel.cs",
+              "RelativeToolTip": "SolarSystemInstallation.Domain\\Models\\MenuModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T17:35:38.984Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "G:\\SolarSystemInstallation_with_sln\\SolarSystemInstallation\\SolarSystemInstallation.Infrastructure\\Repositories\\UserRepository.cs",
+              "RelativeDocumentMoniker": "SolarSystemInstallation.Infrastructure\\Repositories\\UserRepository.cs",
+              "ToolTip": "G:\\SolarSystemInstallation_with_sln\\SolarSystemInstallation\\SolarSystemInstallation.Infrastructure\\Repositories\\UserRepository.cs",
+              "RelativeToolTip": "SolarSystemInstallation.Infrastructure\\Repositories\\UserRepository.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAtwDsAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T14:46:54.342Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DbHelper.cs",
+              "DocumentMoniker": "G:\\SolarSystemInstallation_with_sln\\SolarSystemInstallation\\SolarSystemInstallation.Infrastructure\\DbHelper.cs",
+              "RelativeDocumentMoniker": "SolarSystemInstallation.Infrastructure\\DbHelper.cs",
+              "ToolTip": "G:\\SolarSystemInstallation_with_sln\\SolarSystemInstallation\\SolarSystemInstallation.Infrastructure\\DbHelper.cs",
+              "RelativeToolTip": "SolarSystemInstallation.Infrastructure\\DbHelper.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAgwAkAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T14:44:08.691Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

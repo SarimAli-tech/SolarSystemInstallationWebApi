@@ -1,0 +1,104 @@
+{
+  "info": {
+    "name": "SolarSystemInstallation - API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_postman_id": "f1059f8b-3715-4ede-8096-af447dbbdff6"
+  },
+  "item": [
+    {
+      "name": "Login",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"username\": \"admin\",\n  \"password\": \"123\"\n}"
+        },
+        "url": {
+          "raw": "https://localhost:7045/api/auth/login",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "7045",
+          "path": [
+            "api",
+            "auth",
+            "login"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get Customers (Admin/Employee)",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          }
+        ],
+        "url": {
+          "raw": "https://localhost:7045/api/customer",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "7045",
+          "path": [
+            "api",
+            "customer"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Update Customer (Admin)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"CustomerId\": 1,\n  \"Name\": \"Updated Name\",\n  \"Email\": \"updated@example.com\"\n}"
+        },
+        "url": {
+          "raw": "https://localhost:7045/api/customer/update",
+          "protocol": "https",
+          "host": [
+            "localhost"
+          ],
+          "port": "7045",
+          "path": [
+            "api",
+            "customer",
+            "update"
+          ]
+        }
+      },
+      "response": []
+    }
+  ],
+  "variable": [
+    {
+      "key": "token",
+      "value": ""
+    }
+  ]
+}
